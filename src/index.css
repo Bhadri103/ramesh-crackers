@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   RAMESH CRACKERS - PREMIUM BRAND COLOR SYSTEM
+   Luxurious festive palette with better contrast
+   ============================================ */
+
+@layer base {
+  :root {
+    /* Primary - Regal Gold */
+    --primary-primary: #ffd700;
+    --primary-gold-light: #ffea70;
+    --primary-gold-dark: #c8a200;
+    --primary-amber: #ffc107;
+    --primary-yellow: #f6c90e;
+
+    /* Secondary - Deep Maroon & Festive Red */
+    --secondary-maroon: #7a0019;
+    --secondary-maroon-light: #9c1b2e;
+    --secondary-burgundy: #5a0f1a;
+    --secondary-deep-red: #8b0000;
+    --secondary-wine: #6b0f1a;
+
+    /* Accent - Firework Spectrum */
+    --accent-blue: #0077ff;
+    --accent-purple: #9d4edd;
+    --accent-pink: #ff4da6;
+    --accent-green: #00c49a;
+    --accent-orange: #ff7a00;
+
+    /* Backgrounds - Rich festive warmth */
+    --bg-cream: #fff8e7;
+    --bg-warm: #fff4d6;
+    --bg-dark: #1b0b0b;
+    --bg-light-gold: #fffbea;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: #2e1a1a;
+    font-family: "Poppins", system-ui, sans-serif;
+  }
+}
+
+/* ============================================
+   IMPROVED FIREWORK BRAND FEELING
+   ============================================ */
+@layer utilities {
+  /* Golden gradients for hero and buttons */
+  .bg-gradient-gold {
+    background: linear-gradient(
+      90deg,
+      #ffd700 0%,
+      #ffb800 50%,
+      #c8a200 100%
+    ) !important;
+  }
+
+  /* Festive maroon gradient */
+  .bg-gradient-maroon {
+    background: linear-gradient(90deg, #7a0019 0%, #9c1b2e 100%) !important;
+  }
+
+  /* Gold shimmer text effect */
+  .text-gold-shine {
+    background: linear-gradient(90deg, #fff4b3, #ffd700, #ffc300);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+  }
+
+  /* Premium glow effect for gold buttons */
+  .glow-gold {
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.4), 0 0 25px rgba(255, 215, 0, 0.3),
+      0 0 40px rgba(255, 215, 0, 0.2);
+  }
+
+  /* Premium glow effect for maroon buttons */
+  .glow-maroon {
+    box-shadow: 0 0 10px rgba(122, 0, 25, 0.3), 0 0 25px rgba(122, 0, 25, 0.2),
+      0 0 40px rgba(122, 0, 25, 0.1);
+  }
+
+  /* On hover, lift buttons slightly */
+  .hover\:lift:hover {
+    transform: translateY(-3px);
+    transition: all 0.25s ease-in-out;
+  }
+
+  /* Firework sparkle animation */
+  @keyframes sparkle {
+    0%,
+    100% {
+      opacity: 1;
+      transform: scale(1);
+      filter: drop-shadow(0 0 8px #ffd700);
+    }
+    50% {
+      opacity: 0.85;
+      transform: scale(1.05);
+      filter: drop-shadow(0 0 20px #ffb800);
+    }
+  }
+
+  .animate-sparkle {
+    animation: sparkle 2s ease-in-out infinite;
+  }
+
+  /* Section backgrounds */
+  .bg-festive-light {
+    background: linear-gradient(180deg, #fffbea 0%, #fff4d6 100%);
+  }
+
+  .bg-festive-dark {
+    background: linear-gradient(180deg, #300000 0%, #600000 100%);
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #ffd700, #7a0019);
+  }
+
+  /* Selection highlight */
+  ::selection {
+    background-color: var(--primary-gold);
+    color: var(--secondary-maroon);
+  }
+}
+
+header {
+  width: 100%;
+}
+
+.bg-orange-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(224 145 7);
+}
+.top-100 {
+  margin-top: -150px;
+}
