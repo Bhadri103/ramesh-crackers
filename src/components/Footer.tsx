@@ -22,7 +22,7 @@ import logofooter from "../images/logo.png";
 const Footer = () => {
   const handleWhatsApp = () => {
     window.open(
-      "https://wa.me/911234567890?text=Hi, I would like to inquire about your products",
+      "https://wa.me/919585457441?text=Hi, I would like to inquire about your products",
       "_blank"
     );
   };
@@ -141,9 +141,7 @@ const Footer = () => {
               <div className="flex items-start group">
                 <MapPin className="h-5 w-5 text-orange-500 mr-3 flex-shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
                 <span className="text-gray-300 group-hover:text-white transition-colors">
-                  123 Dummy Street, <br />
-                  Sample City, Example State, <br />
-                  000000
+                 42, north street  <br /> valangaiman pincode 612804, <br />Thiruvarur dist 
                 </span>
               </div>
               <div className="flex items-center group">
@@ -152,16 +150,16 @@ const Footer = () => {
                   className="text-gray-300 hover:text-white transition-colors cursor-pointer"
                   onClick={handleWhatsApp}
                 >
-                  +91 12345 67890
+                  +91 9585457441
                 </span>
               </div>
               <div className="flex items-center group">
                 <Mail className="h-5 w-5 text-orange-500 mr-3 group-hover:scale-110 transition-transform" />
                 <a
-                  href="mailto:info@dummycompany.com"
+                  href="mailto:sales@Rameshfireworks.com"
                   className="text-gray-300 hover:text-white transition-colors"
                 >
-                  info@dummycompany.com
+                  sales@Rameshfireworks.com
                 </a>
               </div>
               <div className="flex items-center group">
